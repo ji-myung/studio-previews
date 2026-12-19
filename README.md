@@ -42,6 +42,17 @@ opsprint-studio/
 | --- | --- |
 | `home-light-1440x7900.png` | Opsprint Studio homepage, full-page light mockup (1440×7900) |
 
+## v3 — 2026-12-19 실행 가능 사업 제안서 (아이템 4개 × 3장 = 12장, 1280×720)
+
+Path: `opsprint-studio/v3/2026-12-19-executable/`
+
+| 아이템 | 1장 · 3초 훅 (문제) | 2장 · 해결 과정 | 3장 · 확실한 결과 |
+| --- | --- | --- |
+| X1 반복 업무 자동화 1건 · 3일 고정가 | `x1-1-hook-1280x720.png` | `x1-2-solution-1280x720.png` | `x1-3-result-1280x720.png` |
+| X2 셀러·점주 정산 누수 3분 진단 | `x2-1-hook-1280x720.png` | `x2-2-solution-1280x720.png` | `x2-3-result-1280x720.png` |
+| X3 바이브코딩 후속 개발 — 배포·출시 3일 | `x3-1-hook-1280x720.png` | `x3-2-solution-1280x720.png` | `x3-3-result-1280x720.png` |
+| X4 1:1 자동화 세팅 멘토링 — 90분 | `x4-1-hook-1280x720.png` | `x4-2-solution-1280x720.png` | `x4-3-result-1280x720.png` |
+
 ## Raw URLs
 
 Images can be embedded directly with the raw URL pattern:
